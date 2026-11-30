@@ -40,29 +40,9 @@ docker compose up --build -d
    npm install
    npm run dev
    ```
-
-3. **Access Application URLs**:
-   - **Frontend Web App**: `http://localhost:5173`
-   - **Swagger / OpenAPI UI**: `http://localhost:8000/docs`
-   - **Backend Health Check**: `http://localhost:8000/health`
-
 ---
 
-## 3. Development Demo Credentials
-
-> **Note**: These credentials are for local evaluation and development only. Never use default demo credentials in production.
-
-| Role | Full Name | Email | Password | Capabilities |
-| :--- | :--- | :--- | :--- | :--- |
-| **Administrator** | Evelyn Sterling | `admin@ticketdesk.enterprise` | `Admin@12345` | Full platform control: all tickets, User/Role/Team management, SLA configuration, Audit Logs, Reports, and System Settings |
-| **IT Support Agent** | Alex Rivera | `alex.rivera@ticketdesk.enterprise` | `Agent@12345` | Support queue triage, accept/assign tickets, status & priority updates, internal notes, Knowledge Base authoring, Reports |
-| **IT Support Agent** | Priya Nair | `priya.nair@ticketdesk.enterprise` | `Agent@12345` | Identity & Security (IAM) support queue and incident resolution |
-| **IT Support Agent** | Marcus Vance | `marcus.vance@ticketdesk.enterprise` | `Agent@12345` | Workplace & Endpoint Engineering support queue |
-| **Employee** | Sarah Chen | `sarah.chen@ticketdesk.enterprise` | `Employee@12345` | Submit tickets, upload attachments, add public comments, track SLA status, reopen resolved tickets, browse Knowledge Base |
-
----
-
-## 4. Running Automated Tests
+## 3. Running Automated Tests
 
 - **Backend & AWS Lambda Pytest Suite**:
   ```bash
