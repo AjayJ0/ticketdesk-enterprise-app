@@ -57,7 +57,7 @@ docker compose up --build -d
 
 ---
 
-## 5. Documentation Index
+## 4. Documentation Index
 
 - [System Architecture](docs/architecture.md)
 - [Database Schema & ER Diagram](docs/database_schema.md)
